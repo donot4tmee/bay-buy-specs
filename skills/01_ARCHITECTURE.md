@@ -4,7 +4,7 @@
 
 **Confidence note:** Verified against `business-logic-v1.1.md` and `db-schema/v1.0.0.sql` on 2026-11-23.
 
-Baybay Basket has web and Android clients, a Supabase-backed API/database, and
+Bay-Buy has web and Android clients, a Supabase-backed API/database, and
 local businesses as content owners. Clients discover public listings, create
 one-business baskets, and synchronize orders. The API owns authorization,
 validation, moderation, and privacy boundaries.

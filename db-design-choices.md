@@ -1,6 +1,6 @@
 # Database design choices: offline-first client–server
 
-> Baybay Basket implementation note: forward migrations use `v1.0.1`,
+> Bay-Buy implementation note: forward migrations use `v1.0.1`,
 > `v1.0.2`, and later patch versions. Full schema snapshots use `v1.1.0`,
 > `v1.2.0`, and later minor versions. The initial MVP schema is
 > `db-schema/v1.0.0.sql`.

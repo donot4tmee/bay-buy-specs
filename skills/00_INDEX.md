@@ -1,6 +1,6 @@
 # 00 — Index
 
-**Purpose:** Entry point for engineers working on Baybay Basket.
+**Purpose:** Entry point for engineers working on Bay-Buy.
 
 **Confidence note:** Verified against the v1.1 specification on 2026-11-23. The code wins.
 
@@ -30,4 +30,4 @@ renumber. Recheck this index after releases, incidents, or schema changes.
 ## Changelog
 
 - 2026-11-23: Added production API, web management, and database-policy implementation notes.
-- 2026-11-23: Initial Baybay Basket specification set.
+- 2026-11-23: Initial Bay-Buy specification set.

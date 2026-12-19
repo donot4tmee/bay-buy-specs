@@ -11,7 +11,7 @@
 - Project Code Name: baybay-basket
 - Project Short Code: BB
 - Short Description: A local grocery ordering and delivery marketplace for Baybay City.
-- Long Description: Baybay Basket connects residents with public-market vendors and
+- Long Description: Bay-Buy connects residents with public-market vendors and
   nearby local stores. Customers browse available goods, place scheduled orders,
   and coordinate pickup or delivery. Businesses manage listings and fulfill orders.
 

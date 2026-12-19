@@ -1,6 +1,6 @@
 # 16 — Engineering Principles
 
-**Purpose:** State the rules that protect Baybay Basket.
+**Purpose:** State the rules that protect Bay-Buy.
 
 **Confidence note:** Verified against v1.1 and the database design on 2026-11-23.
 
