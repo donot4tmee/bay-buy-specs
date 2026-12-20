@@ -9,6 +9,7 @@
 | Web | `npm run build` | Passed: TypeScript build and Vite production build completed. |
 | Web | `npm test` | Passed: TypeScript project check completed. This script does not run a separate web unit-test suite. |
 | API | `npm test` | Passed: 11 tests, 0 failures. |
+| Local API/Supabase preview | `GET /v1/businesses` through the local web proxy | Initial requests failed while Supabase was provisioning (`ENOTFOUND`); the latest request returns HTTP 200 with zero active verified businesses, so no catalog data is displayed. |
 | Android | `gradlew.bat assembleDebug` | Not run: this checkout has no Gradle wrapper, and Gradle/ADB are not available in the checked command environment. |
 
 The API tests cover HTTP discovery and access control, bearer-token handling,
@@ -72,7 +73,7 @@ documented.
 
 ## Visual evidence
 
-No application screenshots were captured in this validation pass. The API tests and web build are not screenshots of a running marketplace; capture real web and Android screens after the API/data environment and Android app are available.
+Browser screenshots of the redesigned local web preview were captured for visual review, but are not inserted into the manuscript. The latest API request succeeds but returns no active verified businesses, so the preview still shows the empty-catalog state. Capture real web catalog screens after actual store and product data are available; Android screenshots remain pending.
 
 ## Project dates
 
