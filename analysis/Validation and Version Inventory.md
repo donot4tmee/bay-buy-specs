@@ -73,7 +73,7 @@ documented.
 
 ## Visual evidence
 
-Browser screenshots of the redesigned local web preview were captured for visual review, but are not inserted into the manuscript. The latest API request succeeds but returns no active verified businesses, so the preview still shows the empty-catalog state. Capture real web catalog screens after actual store and product data are available; Android screenshots remain pending.
+A browser screenshot of the local web preview was inserted as Figure 4 in Chapter 4. It shows the empty-catalog state because the latest API request returns no active verified businesses. Android screenshots remain pending.
 
 ## Project dates
 
