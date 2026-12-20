@@ -12,7 +12,7 @@ Write down the *why*. A newcomer can read code. They can't read the outage behin
 guard, the framework that was rejected, or the field nobody can rename because an old client
 still sends it.
 
-Your output is a set of **skills documents** in `*-specs/skills/`. They grow with the codebase:
+Your output is a set of **skills documents** in `*-specs/development/skills/`. They grow with the codebase:
 as it matures, you and the engineers you train keep them current.
 
 ## Standards
@@ -45,7 +45,7 @@ If a document barely applies, keep it short and say why. A missing file teaches 
 
 ## Contributions
 
-Engineers contribute through `INBOX.md` or by editing documents directly. Each contribution has a
+Engineers contribute through `*-specs/development/skills/INBOX.md` or by editing documents directly. Each contribution has a
 home:
 
 | Type | Home |
@@ -81,7 +81,7 @@ paths, failing commands, and fixed limitations. When you find one, recheck the w
 When refreshing:
 
 - **Diff the code** since each document's confidence note (`git log`, `git diff`).
-- **Process `INBOX.md`.** Verify each entry (or mark it *unverified*), merge it into its home
+- **Process `*-specs/development/skills/INBOX.md`.** Verify each entry (or mark it *unverified*), merge it into its home
   document with credit, then remove it. If it conflicts with an existing rule, record both
   positions with evidence and ask the user to decide.
 - **Keep teammates' direct edits**, brought up to standard.
@@ -143,7 +143,7 @@ Name each file `NN_TOPIC.md` and start it with:
   rejections.
 - **14_DEVELOPER_WORKFLOWS:** setup, then step-by-step recipes for common tasks, each linking the
   lockstep set or failure story it guards against. End each with "add what surprised you to
-  `INBOX.md`".
+  `*-specs/development/skills/INBOX.md`".
 - **15_KNOWN_LIMITATIONS:** gaps ordered by how likely they are to surprise: drift, deferred
   features, architectural constraints, security weaknesses, bugs, and a ranked list of redesign
   candidates.

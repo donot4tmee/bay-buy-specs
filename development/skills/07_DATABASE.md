@@ -2,8 +2,8 @@
 
 **Purpose:** Protect identity, privacy, and synchronization invariants.
 
-**Confidence note:** Verified against `db-schema/v1.0.0.sql`, migration
-`db-schema/v1.0.1.sql`, and `db-design-choices.md` on 2026-11-23.
+**Confidence note:** Verified against `../../design/db-schema/v1.0.0.sql`, migration
+`../../design/db-schema/v1.0.1.sql`, and `../../design/db-design-choices.md` on 2026-11-23.
 
 Every table has a server-only identity `id` and globally shared `uuid`.
 Relationships use `*_uuid`; do not mirror local integer foreign keys. Normal

@@ -2,7 +2,7 @@
 
 **Purpose:** Explain the product boundary before implementation.
 
-**Confidence note:** Verified against `business-logic-v1.1.md` and `db-schema/v1.0.0.sql` on 2026-11-23.
+**Confidence note:** Verified against `../../analysis/business-logic-v1.1.md` and `../../design/db-schema/v1.0.0.sql` on 2026-11-23.
 
 Bay-Buy has web and Android clients, a Supabase-backed API/database, and
 local businesses as content owners. Clients discover public listings, create
